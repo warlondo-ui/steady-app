@@ -1,0 +1,6 @@
+{
+  "name": "Steady — Craving Circuit-Breaker",
+  "description": "A grounded, zero-judgment craving circuit-breaker with breathing resets, 15-minute holds, private anchors, and the SteadyBot companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
